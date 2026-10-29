@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="走進台中公園，認識百年歷史、湖心亭與日月湖，透過清單、表格、照片和影片閱讀城市故事。">
+     <meta name="author" content="許芸禎">
+     <meta name="robots" content="index, follow">
+     <meta property="og:type" content="article">
+     <meta property="og:locale" content="zh_TW">
+     <meta property="og:title" content="台中公園報導｜城市裡的百年風景">
+     <meta property="og:description" content="認識台中公園的百年歷史、湖心亭與日月湖，搭配景點表格、照片、影片及位置地圖。">
+     <meta property="og:image" content="https://pimg.1px.tw/l50740/1547582911-2254132311.jpg">
+     <meta property="og:image:alt" content="台中公園日月湖上的湖心亭">
+     <meta property="article:published_time" content="2026-10-23">
+     <meta property="article:modified_time" content="2026-10-21">
+
+     <title>台中公園報導｜HW07 外部CSS 與相對路徑練習</title>
+     <link rel="stylesheet" href="css/hw07.css">
+
+
+     <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 32px 24px;
+            font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+            font-size: 17px;
+            line-height: 1.85;
+            color: #a15fa9;
+            background-color: #f0f5ff;
+        }
+
+
+        header {
+            padding: 34px 36px;
+            color: #422f48; 
+            border-top: 6px solid #c856ab;
+            border-radius: 6px;
+        }
+
+        h1 {
+            margin: 0 0 16px; 
+            font-size: 2rem;
+            line-height: 1.4;
+            letter-spacing: 0.04em;
+        }
+
+        header p {
+            margin: 10px 0;
+        }
+
+        small {
+            font-size: 0.85em; 
+            font-style: normal;
+        }
+
+
+        nav {
+            margin: 24px 0;
+            padding: 20px 24px;
+            background-color: #b69fd9;
+            border: 1px solid #e3c5e8;
+            border-radius: 6px;
+        }
+
+        nav h2 {
+            margin-top: 0;
+            padding: 0;
+            border: 0;
+            font-size: 1.1rem;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav li {
+            display: inline-block;
+            margin: 4px 6px 4px 0;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 6px 12px;
+            background-color: #e9f1ff;
+            border: 1px solid #d5c4ce;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+        a {
+            color: #47245c;
+            text-underline-offset: 4px;
+            overflow-wrap: anywhere;
+        }
+
+
+        a:hover{
+            color: #781b50; 
+            text-decoration: underline;
+        }
+
+        a:focus-visible, summary:focus-visible {
+            outline: 3px solid #9c38b3; 
+            outline-offset: 4px;
+        }
+
+        section, aside{
+            margin: 24px 0;
+            padding: 24px 28px;
+            background-color: #fffdf8;
+            border: 1px solid #d2d5df;
+            border-radius: 6px;
+        }
+
+        h2 {
+            margin: 0 0 18px; 
+            padding-left: 12px;
+            border-left: 4px solid #545976;
+            font-size: 1.4rem;
+            line-height: 1.5;
+        }
+
+        h3 {
+            margin: 22px 0 10px; 
+            font-size: 1.1rem;
+        }
+
+        p {
+            margin: 12px 0; 
+        }
+
+        ul, ol {
+            padding-left: 1.6em;
+        }
+
+        li {
+            margin: 8px 0; 
+        }
+
+        hr {
+            margin: 26px 0; 
+            border: 0;
+            border-top: 1px solid #c6ccd5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95em;
+            overflow-wrap: anywhere;
+        }
+
+        caption {
+            margin-bottom: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #bbc4cd;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        thead {
+            background-color: #e9dbe2;
+        }
+
+        tbody th {
+            background-color: #f3e9ee;
+        }
+
+        figure {
+            margin: 18px 0;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        figcaption {
+            margin-top: 10px;
+            color: #585363;
+            font-size: 0.85em;
+        }
+
+        iframe {
+            display: block;
+            max-width: 100%;
+            border: 0;
+            border-radius: 4px;
+        }
+
+        .video-frame {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 340px;
+        }
+
+        #tips {
+            background-color: #f0dde2;
+            border-left: 5px solid #9d668a;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 32px;
+            padding: 20px 0;
+            border-top: 2px solid #4f5a76;
+            color: #514c5e;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 16px 12px; 
+                font-size: 16px;
+            }
+
+            haeder, nav, section, aside {
+                padding: 20px 16px;
+            }
+
+            h1 {
+                font-size: 1.65rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+     </style>
+</head>
+<body>
+    <header id="top">
+        <h1>台中公園:城市裡的時光停格</h1>
+        <p>走過湖心亭，漫步林蔭間。</p>
+        <p>作者:許芸禎|報導整理日期:<time datetime="2026-10-22">2026 年 10 月 22 日</time></p>
+        <p><small>本文為資料整理型報導課堂作業，非現場紀錄。</small></p>
+    </header>
+
+
+<nav aria-label="報導目錄">
+    <h2>報導目錄</h2>
+    <u1>
+        <li><a href="#intro">公園簡介</a></li>
+        <li><a href="#highlights">景點特色與遊覽順序</a></li>
+        <li><a href="#table">景點比較表</a></li>
+        <li><a href="#photo">湖心亭照片</a></li>
+        <li><a href="#video">影音報導</a></li>
+        <li><a href="#map">位置地圖</a></li>
+        <li><a href="#tips">走讀小提醒</a></li>
+        <li><a href="#sources">資料來源</a></li>
+    </u1>  
+</nav>
+
+
+<hr>
+
+
+<main>
+    <article aria-label="台中公園專題報導">
+        <section id="intro">
+            <h2>一、公園簡介</h2>
+            <p>
+               台中公園是台中市歷史最悠久的公園之一，建於日治時期，於<strong>1903年10月28日</strong>正式落成啟用，至今已有百年以上的歷史。
+               是台中市最早的公園，也是城市發展的重要見證。公園面積廣達三萬多坪，園內有湖泊、拱橋、亭閣等景觀，其中最具代表性的就是湖心亭。
+               除了自然景觀，公園也保存了許多歷史建築，如望月亭，原為清代台灣省城大北門樓，後移至此地。戰後曾更名為「中山公園」，直到2000年才恢復原名。
+               如今的台中公園不僅是市民休閒散步的好去處，更是文化活動與慶典的重要場地，象徵著台中百年城市的歷史與文化底蘊。
+            </p>
+            <p>
+                <strong>湖心亭</strong>建於1908年，位於台中公園日月湖中央，是為紀念縱貫鐵路全線通車而興建的御休憩所。亭閣採雙併式尖頂設計，結構優美，成為湖中最醒目的地標。
+                最初僅供皇族休憩，直到1914年才正式開放市民參觀。戰後一度改名為「中正亭」，1999年才恢復原名「湖心亭」，並被指定為台中市定古蹟。湖心亭的造型更成為台中市政府
+                徽章、市旗、公車票等意象來源，象徵城市精神。它不僅是市民休憩與拍照的熱門景點，更是台中百年文化的重要象徵，見證了城市的歷史演變與文化傳承。
+            </p>
+            <p>公園地址:台中市北區雙十路一段 65 號。<br>閱讀重點：歷史地標、湖畔景觀與城市綠地。</p>
+        </section>
+
+        <section id="highlights">
+            <h2>二、景點特色與遊覽順序</h2>
+            <h3>值得留意的特色</h3>
+
+            <u1>
+                <li><strong>歷史建築：</strong>湖心亭連結了公園與縱貫鐵路通車的歷史。</li>
+                <li><strong>湖畔風景：</strong>日月湖與湖心亭形成公園具有辨識度的景觀。</li>
+                <li><strong>城市綠地：</strong>園內的草地與樹木提供接近自然的空間。</li>
+            </u1>
+
+            <h3>推薦遊覽順序</h3>
+            <p>以下是本報導規劃的遊覽建議，並非官方指定路線。</p>
+
+            <ol>
+                <li>進入公園後，先閱讀現場導覽資訊，確認各景點位置。</li>
+                <li>走到日月湖畔，觀察湖心亭的外觀與水面倒影。</li>
+                <li>前往望月亭一帶，閱讀解說牌並認識公園的歷史。</li>
+                <li>沿園內步道散步，最後在休憩空間整理今日的觀察。</li>
+            </ol>
+        </section>
+
+        <section id="table">
+            <h2>三、景點比較表</h2>
+
+            <table border="1">
+                 <caption>台中公園三處景點的特色與觀察重點</caption>
+
+                 <thead>
+                    <tr>
+                         <th scope="col">景點名稱</th>
+                         <th scope="col">主要特色</th>
+                         <th scope="col">建議觀察重點</th>
+                    </tr>
+                 </thead>
+
+                 <tbody>
+                    <tr>
+                        <th scope="row">湖心亭</th>
+                        <td>建於1908年的市定古蹟</td>
+                        <td>亭體外觀及與鐵路通車的歷史關係</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">日月湖</th>
+                        <td>湖心亭所在的湖泊</td>
+                        <td>湖面倒影及湖畔景觀</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">望月亭</th>
+                        <td>與清代臺灣府城相關的歷史遺跡</td>
+                        <td>建築外觀及現場歷史解說</td>
+                    </tr>
+                 </tbody>
+            </table>
+        </section>
+
+        <section id="photo">
+            <h2>>四、湖心亭照片</h2>
+
+            <figure>
+
+                <img
+                    src="https://www.tchac.taichung.gov.tw/uploads/tchac/images/large/b10a5ff5-12ce-45d3-a13c-9fd43e531b7b.jpg"
+                    alt="台中公園日月湖上的湖心亭"
+                    width="480">
+                <figcaption>
+                    湖心亭是台中公園的重要地標。
+                    圖片來源:<a href="https://www.tchac.taichung.gov.tw/building?uid=33&pid=15"></a>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section id="video">
+            <h2>五、影音報導</h2>
+            <p>透過下方影片認識台中公園與湖心亭，再比較影片畫面與本文介紹的景點。</p>
+
+
+            <iframe
+                width="480"
+                height="270"
+                src="https://www.youtube.com/embed/LwQnIeJusPE?si=7C1PF7QT30m_WuDx" 
+                title="台中公園湖心亭介紹影片"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <p>
+                若播放器無法播放，請
+                <a href="https://youtu.be/LwQnIeJusPE?si=lQyCmIFFdx15hkPt" target="_blank" rel="noopener noreferrer">在 YouTube 觀看湖心亭介紹影片(另開分頁)</a>
+            </p>
+            <p><small>影片為外部作者發布的介紹，現場狀況請以最新官方資訊為準。<</small></p>
+        </section>
+
+        <section id="map">
+            <h2>六、位置地圖:找到台中公園</h2>
+            <p>台中公園位於台中市北區，地址為<strong>雙十路一段 65 號</strong>。
+            下方地圖標示本文介紹的公園位置，方便讀者對照景點與周邊街道。</p>
+
+            <iframe
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116476.62610310702!2d120.56403243252889!3d24.17543016181609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693d6b9b1624e5%3A0x104e57f0c891d03b!2z6Ie65Lit5YWs5ZyS!5e0!3m2!1szh-TW!2stw!4v1792050473941!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <p><a href="https://maps.app.goo.gl/5iqxpKaJCCNBLBBc8">"在 Google 地圖開啟台中公園（另開分頁）</a></p>
+            <p><small>位置查詢由 Google 地圖提供；抵達後請依現場導覽牌確認入口與步道。</small></p>
+        </section>
+
+        <hr>
+
+        <aside id="tips" aria-labelledby="tips-title">
+            <h2 id="tips-title">走讀小提醒</h2>
+            <details open>
+                <summary>出發前與走讀時，記得這三件事</summary>
+                <ul>
+                    <li>攜帶飲用水，依天氣準備防曬或雨具。</li>
+                    <li>在湖畔留意安全，尊重古蹟並保持環境整潔。</li>
+                    <li>以文字或照片記錄觀察；若寫入報導，區分現場觀察與引用資料。</li>
+                </ul>
+            </details>
+        </aside>
+
+        <hr>
+        <section id="sources">
+            <h2>七、資料來源</h2>
+            <p>本報導依下列資料整理，散步順序與觀察建議由許芸禎規劃。</p>
+
+            <ul>
+                <li><a href="https://www.tchac.taichung.gov.tw/building?uid=33&pid=15" target="_blank" rel="noopener noreferrer"></a></li>
+                <li><a href="https://youtu.be/LwQnIeJusPE?si=lQyCmIFFdx15hkPt" target="_blank" rel="noopener noreferrer"></a></li>
+            </ul>
+            <p><small>資料整理日期:2026年10月29日</small></p>
+        </section>
+    </article>
+</main>
+
+<hr>
+
+<footer>
+    <p><strong>第七次 HTML 與CSS 作業範例|台中公園報導</strong></p>
+    <p><small>作者:HTML 許芸禎.更新日期:2026 年 10 月 29 日</small></p>
+    <p><a href="#top">回到首頁</a></p>
+</footer>
+</body>
+</html>
