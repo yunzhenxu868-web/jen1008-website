@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>台中帝國製糖廠文化園區 | 歷史人文與生態景觀專題介紹</title>
+    <meta name="description" content="深入探索台中帝國製糖廠歷史產業故事館。本專題詳細介紹帝國糖廠的歷史沿革、建築特色、帝國糖廠湧泉公園生態、最新展覽活動及交通導覽資訊。">
+    <meta name="keywords" content="台中帝國糖廠, 帝國製糖廠, 台中景點, 湧泉公園, 產業文化資產, 台中東區歷史, 帝國糖廠導覽">
+    <meta name="author" content="帝國糖廠專題研究小組">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph (OG) Meta Tags for Social Sharing -->
+    <meta property="og:title" content="台中帝國製糖廠文化園區 | 歷史人文與生態景觀專題">
+    <meta property="og:description" content="結合歷史記憶與現代綠能的城市遺產，帶您一覽台中帝國糖廠的過往與今朝。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="zh_TW">
+
+    <!-- JSON-LD Structured Data for Rich Search Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristAttraction",
+      "name": "歷史建築帝國製糖廠臺中營業所",
+      "description": "興建於日治時期的帝國製糖株式會社臺中營業所，現轉型為展示台中產業歷史與藝文展演的文化園區。",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "樂業路30號",
+        "addressLocality": "東區",
+        "addressRegion": "台中市",
+        "postalCode": "401",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 24.1368,
+        "longitude": 120.6908
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Sans-Serif&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Theme Extension -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sugar: {
+                            50: '#fdfbf7',
+                            100: '#f7f2e7',
+                            200: '#ebe0c9',
+                            300: '#dbc7a1',
+                            600: '#a37943',
+                            700: '#855d32',
+                            800: '#69482b',
+                            900: '#47311d',
+                        },
+                        amberBrick: '#9E472A',
+                        pineGreen: '#2D5A27'
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['ui-sans-serif', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a37943;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #855d32;
+        }
+        .page-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .page-section.active {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-sugar-50 text-gray-800 font-sans leading-relaxed min-h-screen flex flex-col selection:bg-sugar-300 selection:text-sugar-900">
+
+    <!-- Header / Navbar -->
+    <header id="main-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-md transition-all duration-300 border-b border-sugar-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Site Title -->
+                <a href="#home" onclick="navigateTo('home')" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-full bg-sugar-700 flex items-center justify-center text-white font-serif font-bold text-xl group-hover:bg-amberBrick transition-colors shadow">
+                        糖
+                    </div>
+                    <div>
+                        <span class="block text-xl font-serif font-bold text-sugar-900 tracking-wide">台中帝國糖廠</span>
+                        <span class="block text-xs text-sugar-600 font-sans">專題研究與數位導覽網</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-1 lg:space-x-2">
+                    <button onclick="navigateTo('home')" id="nav-home" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors text-sugar-700 hover:bg-sugar-100 flex items-center gap-1.5">
+                        <i class="fa-solid fa-house"></i> 首頁總覽
+                    </button>
+                    <button onclick="navigateTo('history')" id="nav-history" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors text-gray-600 hover:bg-sugar-100 flex items-center gap-1.5">
+                        <i class="fa-solid fa-landmark"></i> 歷史沿革
+                    </button>
+                    <button onclick="navigateTo('park')" id="nav-park" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors text-gray-600 hover:bg-sugar-100 flex items-center gap-1.5">
+                        <i class="fa-solid fa-tree"></i> 園區導覽
+                    </button>
+                    <button onclick="navigateTo('exhibitions')" id="nav-exhibitions" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors text-gray-600 hover:bg-sugar-100 flex items-center gap-1.5">
+                        <i class="fa-solid fa-palette"></i> 展覽活動
+                    </button>
+                    <button onclick="navigateTo('info')" id="nav-info" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors text-gray-600 hover:bg-sugar-100 flex items-center gap-1.5">
+                        <i class="fa-solid fa-location-dot"></i> 參觀資訊
+                    </button>
+                </nav>
+
+                <!-- Header CTA Button -->
+                <div class="hidden md:block">
+                    <button onclick="navigateTo('info')" class="bg-amberBrick hover:bg-red-800 text-white px-5 py-2.5 rounded-full text-sm font-medium shadow-md transition-all hover:shadow-lg flex items-center gap-2">
+                        <i class="fa-solid fa-calendar-check"></i> 預約導覽
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" class="text-gray-700 hover:text-sugar-700 focus:outline-none p-2 rounded-md" aria-label="打開選單">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay & Sidebar -->
+    <div id="mobile-drawer-overlay" class="fixed inset-0 bg-black/50 z-50 hidden transition-opacity duration-300"></div>
+    <aside id="mobile-drawer" class="fixed top-0 left-0 w-72 h-full bg-white z-50 transform -translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col justify-between">
+        <div>
+            <!-- Drawer Header -->
+            <div class="p-5 bg-sugar-900 text-white flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-8 h-8 rounded-full bg-amberBrick flex items-center justify-center font-serif font-bold text-base">糖</div>
+                    <span class="font-serif font-bold text-lg">帝國糖廠專題</span>
+                </div>
+                <button id="close-drawer-btn" class="text-gray-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation List -->
+            <nav class="p-4 space-y-1">
+                <a href="#home" onclick="navigateTo('home'); closeDrawer();" class="mobile-nav-btn block px-4 py-3 rounded-lg text-base font-medium text-sugar-800 hover:bg-sugar-100 flex items-center gap-3">
+                    <i class="fa-solid fa-house w-6 text-sugar-600"></i> 首頁總覽
+                </a>
+                <a href="#history" onclick="navigateTo('history'); closeDrawer();" class="mobile-nav-btn block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-sugar-100 flex items-center gap-3">
+                    <i class="fa-solid fa-landmark w-6 text-sugar-600"></i> 歷史沿革與建築
+                </a>
+                <a href="#park" onclick="navigateTo('park'); closeDrawer();" class="mobile-nav-btn block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-sugar-100 flex items-center gap-3">
+                    <i class="fa-solid fa-tree w-6 text-sugar-600"></i> 園區導覽與景觀
+                </a>
+                <a href="#exhibitions" onclick="navigateTo('exhibitions'); closeDrawer();" class="mobile-nav-btn block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-sugar-100 flex items-center gap-3">
+                    <i class="fa-solid fa-palette w-6 text-sugar-600"></i> 展覽與文化活動
+                </a>
+                <a href="#info" onclick="navigateTo('info'); closeDrawer();" class="mobile-nav-btn block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-sugar-100 flex items-center gap-3">
+                    <i class="fa-solid fa-location-dot w-6 text-sugar-600"></i> 參觀資訊與交通
+                </a>
+            </nav>
+        </div>
+
+        <!-- Drawer Footer -->
+        <div class="p-5 border-t border-gray-200 bg-sugar-50">
+            <p class="text-xs text-gray-500 mb-3">開館時間：週二至週日 10:00 - 18:00 (週一休館)</p>
+            <button onclick="navigateTo('info'); closeDrawer();" class="w-full bg-amberBrick hover:bg-red-800 text-white py-2.5 rounded-lg font-medium text-sm transition-colors text-center shadow">
+                預約團體導覽
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow">
+        
+        <!-- SECTION 1: HOME (首頁) -->
+        <section id="section-home" class="page-section active">
+            <!-- Hero Banner -->
+            <div class="relative bg-sugar-900 text-white overflow-hidden">
+                <div class="absolute inset-0 z-0">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80" alt="台中帝國糖廠歷史建築全景" class="w-full h-full object-cover opacity-35 filter brightness-90">
+                    <div class="absolute inset-0 bg-gradient-to-r from-sugar-900/90 via-sugar-900/60 to-transparent"></div>
+                </div>
+
+                <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 lg:py-40">
+                    <div class="max-w-2xl">
+                        <span class="inline-block bg-amberBrick/90 text-white text-xs md:text-sm font-semibold px-3 py-1 rounded-full mb-4 tracking-wider uppercase">
+                            歷史建築數位專題展
+                        </span>
+                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight text-white mb-6 leading-tight">
+                            風華再現：<br><span class="text-sugar-300">台中帝國製糖廠</span>
+                        </h1>
+                        <p class="text-base sm:text-lg text-sugar-100 mb-8 leading-relaxed">
+                            佇立於台中東區的歷史遺產，從日治時期的黑金製糖工業核心，歷經停產廢棄與重生，如今化身為融合歷史人文與湧泉生態的文化新地標。
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <button onclick="navigateTo('history')" class="bg-sugar-600 hover:bg-sugar-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg transition-transform hover:-translate-y-0.5 flex items-center gap-2">
+                                探索糖廠歷史 <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                            <button onclick="navigateTo('park')" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 font-medium px-6 py-3 rounded-lg transition-colors flex items-center gap-2">
+                                園區地圖導覽
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Features / Highlights Grid -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-sugar-900 mb-4">專題核心亮點</h2>
+                    <div class="w-16 h-1 bg-amberBrick mx-auto mb-4"></div>
+                    <p class="text-gray-600">透過四個維度，帶您全面理解這座產業文化遺產的過去、現在與未來。</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-sugar-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-lg bg-sugar-100 text-sugar-700 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-scroll"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-sugar-900 mb-2">百年的產業記憶</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            創立於1912年，曾是台灣糖業發展的重要重鎮，見證台中東區產業聚落的興衰。
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-sugar-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-lg bg-sugar-100 text-sugar-700 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-monument"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-sugar-900 mb-2">裝飾風藝術建築</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            保留日治時期「臺中營業所」建築，具西洋古典與現代簡潔特徵，為台中市定歷史建築。
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-sugar-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-lg bg-sugar-100 text-sugar-700 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-sugar-900 mb-2">湧泉公園生態湖</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            開發過程中意外發現地下水湧出形成的池塘，如今蛻變為綠意盎然的都會生態公園。
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-sugar-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-lg bg-sugar-100 text-sugar-700 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-sugar-900 mb-2">產業文化新創新</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            結合展覽、主題市集、文化餐飲與職人手作，將舊歷史注入當代創新文化能量。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Overview Banner Section -->
+            <div class="bg-sugar-100 border-y border-sugar-200 py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <span class="text-sugar-700 font-semibold text-sm tracking-wider uppercase">專題亮點報導</span>
+                            <h2 class="text-3xl font-serif font-bold text-sugar-900 mt-2 mb-6">從「黑金工業」到「藝文之湖」</h2>
+                            <p class="text-gray-700 mb-4 leading-relaxed">
+                                帝國製糖廠臺中營業所興建於日治時期 1935 年，前身為帝國製糖株式會社之臺中工場。二戰後由台灣糖業公司接收，稱為台中糖廠。
+                            </p>
+                            <p class="text-gray-700 mb-6 leading-relaxed">
+                                隨產業結構轉型，糖廠於 1990 年代關閉。經歷多年的妥善規劃與文化修復，古蹟主體得以完整保留，並結合周邊 6.09 公頃的公園綠地，開放為民眾休憩與學習產業歷史的文化園區。
+                            </p>
+                            <button onclick="navigateTo('history')" class="text-amberBrick font-bold hover:text-red-900 flex items-center gap-2 group">
+                                閱讀詳細歷史脈絡 <i class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                            </button>
+                        </div>
+                        <div class="relative">
+                            <div class="aspect-video rounded-xl overflow-hidden shadow-2xl border-4 border-white">
+                                <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" alt="帝國糖廠公園池畔與綠地" class="w-full h-full object-cover">
+                            </div>
+                            <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg border border-sugar-200 hidden sm:block max-w-xs">
+                                <p class="text-xs text-gray-500">園區現況</p>
+                                <p class="text-sm font-bold text-sugar-900">融合歷史古蹟與生態湖泊的宜居休閒廊帶</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 2: HISTORY (歷史沿革) -->
+        <section id="section-history" class="page-section">
+            <!-- Header section -->
+            <div class="bg-sugar-900 text-white py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-serif font-bold mb-4">歷史沿革與建築特色</h1>
+                    <p class="text-sugar-200 max-w-2xl mx-auto text-sm sm:text-base">
+                        跨越百年時空，紀錄從日治產業蓬勃發展到現代化文化資產保存的完整軌跡。
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <!-- Timeline Section -->
+                <div class="mb-20">
+                    <h2 class="text-2xl font-serif font-bold text-sugar-900 mb-8 text-center">糖廠歲月時間軸</h2>
+                    
+                    <div class="relative border-l-2 border-sugar-300 ml-4 md:ml-32 space-y-12">
+                        <!-- Timeline Item 1 -->
+                        <div class="relative pl-8 md:pl-12 group">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sugar-600 group-hover:bg-amberBrick ring-4 ring-white transition-colors"></div>
+                            <div class="md:absolute md:-left-32 md:top-1 text-sm font-bold text-sugar-700 md:text-right md:w-24">1912 年</div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-sugar-100 hover:shadow-md transition-shadow">
+                                <h3 class="text-lg font-bold text-sugar-900 mb-2">帝國製糖株式會社創立</h3>
+                                <p class="text-gray-600 text-sm">帝國製糖株式會社於台中設立製糖工場，大規模壓榨甘蔗生產粗糖，帶動台中東區產業發展與鐵路運輸繁榮。</p>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 2 -->
+                        <div class="relative pl-8 md:pl-12 group">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sugar-600 group-hover:bg-amberBrick ring-4 ring-white transition-colors"></div>
+                            <div class="md:absolute md:-left-32 md:top-1 text-sm font-bold text-sugar-700 md:text-right md:w-24">1935 年</div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-sugar-100 hover:shadow-md transition-shadow">
+                                <h3 class="text-lg font-bold text-sugar-900 mb-2">臺中營業所建築落成</h3>
+                                <p class="text-gray-600 text-sm">現存的「臺中營業所」主體建築竣工，主要作為辦公大樓使用。建築樣式融入當時代流行的裝飾風藝術（Art Deco）風格。</p>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 3 -->
+                        <div class="relative pl-8 md:pl-12 group">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sugar-600 group-hover:bg-amberBrick ring-4 ring-white transition-colors"></div>
+                            <div class="md:absolute md:-left-32 md:top-1 text-sm font-bold text-sugar-700 md:text-right md:w-24">1945 年</div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-sugar-100 hover:shadow-md transition-shadow">
+                                <h3 class="text-lg font-bold text-sugar-900 mb-2">戰後接管與糖廠更名</h3>
+                                <p class="text-gray-600 text-sm">二次世界大戰後，政府接管日產成立台灣糖業公司，該場區正式更名為「台中糖廠」，持續擔任台灣重要糖業基地。</p>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 4 -->
+                        <div class="relative pl-8 md:pl-12 group">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sugar-600 group-hover:bg-amberBrick ring-4 ring-white transition-colors"></div>
+                            <div class="md:absolute md:-left-32 md:top-1 text-sm font-bold text-sugar-700 md:text-right md:w-24">1990 年代</div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-sugar-100 hover:shadow-md transition-shadow">
+                                <h3 class="text-lg font-bold text-sugar-900 mb-2">停產與開發階段</h3>
+                                <p class="text-gray-600 text-sm">受國際糖價影響及經濟轉型，糖廠於 1993 年停止關閉。土地一度進行開發建設計畫，後來建案暫停留存龐大基坑。</p>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 5 -->
+                        <div class="relative pl-8 md:pl-12 group">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-sugar-600 group-hover:bg-amberBrick ring-4 ring-white transition-colors"></div>
+                            <div class="md:absolute md:-left-32 md:top-1 text-sm font-bold text-sugar-700 md:text-right md:w-24">2007 年至今</div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-sugar-100 hover:shadow-md transition-shadow">
+                                <h3 class="text-lg font-bold text-sugar-900 mb-2">登錄歷史建築與活化重生</h3>
+                                <p class="text-gray-600 text-sm">2007年台中市政府將「帝國製糖廠臺中營業所」登錄為市定歷史建築。修復計畫啟動後，於 2019 年底正式對外開放。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architectural Features Detail Grid -->
+                <div>
+                    <h2 class="text-2xl font-serif font-bold text-sugar-900 mb-8 text-center">建築工藝與設計特色</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="bg-white rounded-xl overflow-hidden shadow-md border border-sugar-100">
+                            <div class="h-48 bg-sugar-200 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="屋頂與桁架細節" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-bold text-lg text-sugar-900 mb-2">鋼筋混凝土與西洋屋架</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    主體結構為鋼筋混凝土造，屋頂則採用結構嚴密的木作西洋桁架，展現日治中後期成熟的現代建築工藝技術。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl overflow-hidden shadow-md border border-sugar-100">
+                            <div class="h-48 bg-sugar-200 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="建築外觀幾何造型" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-bold text-lg text-sugar-900 mb-2">簡潔洗石子立面</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    外牆塗面主要為洗石子飾面，入口正面設有簡潔的門廊與直線條幾何裝飾，呈現出簡潔俐落的現代風格。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl overflow-hidden shadow-md border border-sugar-100">
+                            <div class="h-48 bg-sugar-200 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1509660933844-6910e1276570?auto=format&fit=crop&w=600&q=80" alt="採光與通風設計" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-bold text-lg text-sugar-900 mb-2">高窗通風與採光規劃</h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    室內擁有挑高空間與連續開窗設計，充分考量了亞熱帶氣候的通風與自然採光需求，創造舒適的辦公環境。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 3: PARK & MAP (園區導覽) -->
+        <section id="section-park" class="page-section">
+            <div class="bg-sugar-900 text-white py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-serif font-bold mb-4">園區導覽與景點地圖</h1>
+                    <p class="text-sugar-200 max-w-2xl mx-auto text-sm sm:text-base">
+                        結合湧泉公園生態湖、歷史建築與景觀步道，點擊下方景點查看詳細說明。
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <!-- Interactive Map / Hotspot Area -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Spots Selector List -->
+                    <div class="space-y-3">
+                        <h2 class="text-xl font-serif font-bold text-sugar-900 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-map-pin text-amberBrick"></i> 園區重點景點
+                        </h2>
+
+                        <button onclick="selectSpot(0)" id="spot-btn-0" class="spot-btn w-full text-left p-4 rounded-xl border border-sugar-200 bg-white hover:border-sugar-600 transition-all shadow-sm flex items-center justify-between group active-spot border-l-4 border-l-amberBrick">
+                            <div>
+                                <span class="text-xs text-amberBrick font-bold tracking-wider">01. 歷史古蹟區</span>
+                                <h3 class="font-bold text-sugar-900">帝國製糖廠臺中營業所</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-gray-400 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+
+                        <button onclick="selectSpot(1)" id="spot-btn-1" class="spot-btn w-full text-left p-4 rounded-xl border border-sugar-200 bg-white hover:border-sugar-600 transition-all shadow-sm flex items-center justify-between group">
+                            <div>
+                                <span class="text-xs text-sugar-600 font-bold tracking-wider">02. 生態水岸區</span>
+                                <h3 class="font-bold text-sugar-900">帝國糖廠湧泉公園湖畔</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-gray-400 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+
+                        <button onclick="selectSpot(2)" id="spot-btn-2" class="spot-btn w-full text-left p-4 rounded-xl border border-sugar-200 bg-white hover:border-sugar-600 transition-all shadow-sm flex items-center justify-between group">
+                            <div>
+                                <span class="text-xs text-sugar-600 font-bold tracking-wider">03. 鐵道人文區</span>
+                                <h3 class="font-bold text-sugar-900">舊糖鐵軌道意象步道</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-gray-400 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+
+                        <button onclick="selectSpot(3)" id="spot-btn-3" class="spot-btn w-full text-left p-4 rounded-xl border border-sugar-200 bg-white hover:border-sugar-600 transition-all shadow-sm flex items-center justify-between group">
+                            <div>
+                                <span class="text-xs text-sugar-600 font-bold tracking-wider">04. 景觀地標</span>
+                                <h3 class="font-bold text-sugar-900">星泉湖環湖木棧道</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-gray-400 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+
+                    <!-- Spot Detail Preview Card (Occupies 2 Cols on large screen) -->
+                    <div class="lg:col-span-2">
+                        <div class="bg-white rounded-2xl shadow-xl border border-sugar-200 overflow-hidden">
+                            <div class="relative h-64 sm:h-80 bg-gray-200">
+                                <img id="spot-image" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80" alt="景點圖片" class="w-full h-full object-cover">
+                                <div class="absolute bottom-4 left-4 bg-sugar-900/80 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-full" id="spot-tag">
+                                    歷史古蹟區
+                                </div>
+                            </div>
+                            <div class="p-6 sm:p-8">
+                                <h3 id="spot-title" class="text-2xl font-serif font-bold text-sugar-900 mb-3">帝國製糖廠臺中營業所</h3>
+                                <p id="spot-description" class="text-gray-600 leading-relaxed mb-6">
+                                    這座歷史建築為日本帝國製糖株式會社於1935年創立的營業辦公大樓。室內保留了挑高桁架結構，目前常態舉辦台中產業文化展覽、職人手作體驗及文化餐飲服務。
+                                </p>
+                                <div class="grid grid-cols-2 gap-4 border-t border-sugar-100 pt-4 text-xs text-gray-500">
+                                    <div><i class="fa-solid fa-clock text-sugar-600 mr-1.5"></i> 建議停留時間：45 - 60 分鐘</div>
+                                    <div><i class="fa-solid fa-ticket text-sugar-600 mr-1.5"></i> 門票資訊：免費入園 (展覽依現場為主)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Grid System -->
+                <div class="mt-16">
+                    <h2 class="text-2xl font-serif font-bold text-sugar-900 mb-8 text-center">園區景緻影像集</h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="group relative overflow-hidden rounded-xl shadow-md h-60">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="展覽館內部" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex items-end">
+                                <span class="text-white font-medium text-sm">展館歷史空間展示</span>
+                            </div>
+                        </div>
+
+                        <div class="group relative overflow-hidden rounded-xl shadow-md h-60">
+                            <img src="https://images.unsplash.com/photo-1509660933844-6910e1276570?auto=format&fit=crop&w=600&q=80" alt="公園生態湖水景" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex items-end">
+                                <span class="text-white font-medium text-sm">湧泉公園湖畔漫步</span>
+                            </div>
+                        </div>
+
+                        <div class="group relative overflow-hidden rounded-xl shadow-md h-60">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="夕陽下的糖廠建築" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex items-end">
+                                <span class="text-white font-medium text-sm">黃昏時分的古蹟立面</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 4: EXHIBITIONS (展覽活動) -->
+        <section id="section-exhibitions" class="page-section">
+            <div class="bg-sugar-900 text-white py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-serif font-bold mb-4">展覽與文化活動</h1>
+                    <p class="text-sugar-200 max-w-2xl mx-auto text-sm sm:text-base">
+                        探索園區豐富的歷史主題特展、產業文化講座與週末藝文市集。
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <!-- Exhibition Category Filter -->
+                <div class="flex justify-center gap-2 mb-10 flex-wrap">
+                    <button onclick="filterExhibitions('all')" class="ex-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-sugar-700 text-white shadow">全部活動</button>
+                    <button onclick="filterExhibitions('current')" class="ex-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 hover:bg-sugar-100 border border-gray-200">當期特展</button>
+                    <button onclick="filterExhibitions('permanent')" class="ex-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 hover:bg-sugar-100 border border-gray-200">常設展覽</button>
+                    <button onclick="filterExhibitions('events')" class="ex-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 hover:bg-sugar-100 border border-gray-200">主題市集與講座</button>
+                </div>
+
+                <!-- Exhibitions Grid Card -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Exhibition Card 1 -->
+                    <div class="ex-card bg-white rounded-xl shadow-md border border-sugar-100 overflow-hidden flex flex-col justify-between" data-category="permanent">
+                        <div>
+                            <div class="relative h-48 bg-sugar-200">
+                                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80" alt="台中產業記憶展" class="w-full h-full object-cover">
+                                <span class="absolute top-3 right-3 bg-pineGreen text-white text-xs px-2.5 py-1 rounded-full font-medium">常設展</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">【常設展】台中產業記憶特展</h3>
+                                <p class="text-xs text-amberBrick font-bold mb-3"><i class="fa-solid fa-calendar mr-1"></i> 全年開放 10:00 - 18:00</p>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    透過珍貴的老照片、歷史文獻與蔗糖壓榨老器物，再現台中東區黑金產業時期的輝煌榮景。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-sugar-50 mt-4">
+                            <span class="text-xs text-gray-500">展覽地點：展覽館一樓主展廳</span>
+                        </div>
+                    </div>
+
+                    <!-- Exhibition Card 2 -->
+                    <div class="ex-card bg-white rounded-xl shadow-md border border-sugar-100 overflow-hidden flex flex-col justify-between" data-category="current">
+                        <div>
+                            <div class="relative h-48 bg-sugar-200">
+                                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="職人手作藝文特展" class="w-full h-full object-cover">
+                                <span class="absolute top-3 right-3 bg-amberBrick text-white text-xs px-2.5 py-1 rounded-full font-medium">當期展覽</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">【當期】甜蜜意象：糖藝與當代工藝展</h3>
+                                <p class="text-xs text-amberBrick font-bold mb-3"><i class="fa-solid fa-calendar mr-1"></i> 2026.03.01 - 2026.06.30</p>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    邀請多位當代工藝藝術家，以「糖與生活」為靈感，跨界呈現陶瓷、玻璃與編織藝術創作。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-sugar-50 mt-4">
+                            <span class="text-xs text-gray-500">展覽地點：展覽館二樓多功能展廳</span>
+                        </div>
+                    </div>
+
+                    <!-- Exhibition Card 3 -->
+                    <div class="ex-card bg-white rounded-xl shadow-md border border-sugar-100 overflow-hidden flex flex-col justify-between" data-category="events">
+                        <div>
+                            <div class="relative h-48 bg-sugar-200">
+                                <img src="https://images.unsplash.com/photo-1509660933844-6910e1276570?auto=format&fit=crop&w=600&q=80" alt="週末湧泉文創市集" class="w-full h-full object-cover">
+                                <span class="absolute top-3 right-3 bg-sugar-600 text-white text-xs px-2.5 py-1 rounded-full font-medium">主題市集</span>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">湖畔湧泉週末文創市集</h3>
+                                <p class="text-xs text-amberBrick font-bold mb-3"><i class="fa-solid fa-calendar mr-1"></i> 每週六、日 11:00 - 17:00</p>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    集結手作甜點、古著手作、獨立設計品牌與街頭藝人演出，為假日湖畔帶來輕鬆愜意的文藝氛圍。
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 border-t border-sugar-50 mt-4">
+                            <span class="text-xs text-gray-500">地點：帝國糖廠戶外星泉湖畔廣場</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 5: INFO & FAQ (參觀資訊與交通) -->
+        <section id="section-info" class="page-section">
+            <div class="bg-sugar-900 text-white py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-serif font-bold mb-4">參觀資訊與交通指南</h1>
+                    <p class="text-sugar-200 max-w-2xl mx-auto text-sm sm:text-base">
+                        提供開館時間、交通方式及團體導覽預約服務。
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <!-- Info Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                    <!-- Opening Hours Card -->
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-sugar-200 flex flex-col items-center text-center">
+                        <div class="w-14 h-14 bg-sugar-100 text-sugar-700 rounded-full flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">開放時間</h3>
+                        <p class="text-gray-600 text-sm mb-2">週二至週日：10:00 - 18:00</p>
+                        <p class="text-amberBrick font-bold text-xs">每週一休館 (逢國定假日順延)</p>
+                        <p class="text-xs text-gray-400 mt-2">戶外湧泉公園全天候開放</p>
+                    </div>
+
+                    <!-- Admission Card -->
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-sugar-200 flex flex-col items-center text-center">
+                        <div class="w-14 h-14 bg-sugar-100 text-sugar-700 rounded-full flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-ticket"></i>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">門票費用</h3>
+                        <p class="text-gray-600 text-sm mb-2">園區及常設展：免費參觀</p>
+                        <p class="text-gray-500 text-xs">特展門票依現場告示為主</p>
+                        <p class="text-xs text-gray-400 mt-2">導覽服務需提前預約</p>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-sugar-200 flex flex-col items-center text-center">
+                        <div class="w-14 h-14 bg-sugar-100 text-sugar-700 rounded-full flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold text-sugar-900 mb-2">園區地址</h3>
+                        <p class="text-gray-600 text-sm mb-2">401 台中市東區樂業路 30 號</p>
+                        <p class="text-gray-500 text-xs">鄰近台中火車站及 Mitsui Shopping Park LaLaport</p>
+                    </div>
+                </div>
+
+                <!-- Transportation Methods Grid -->
+                <div class="bg-sugar-100 rounded-2xl p-8 mb-16 border border-sugar-200">
+                    <h2 class="text-2xl font-serif font-bold text-sugar-900 mb-6 text-center">如何抵達帝國糖廠</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white p-5 rounded-xl shadow-sm">
+                            <div class="flex items-center gap-3 mb-3">
+                                <i class="fa-solid fa-train text-amberBrick text-xl"></i>
+                                <h4 class="font-bold text-sugar-900">搭乘鐵路/高鐵</h4>
+                            </div>
+                            <p class="text-xs text-gray-600 leading-relaxed">
+                                搭乘台鐵至「台中火車站」，由大智北路出口步行約 10-12 分鐘即可到達；若搭乘高鐵，請於台中站轉乘台鐵區間車至台中車站。
+                            </p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl shadow-sm">
+                            <div class="flex items-center gap-3 mb-3">
+                                <i class="fa-solid fa-bus text-amberBrick text-xl"></i>
+                                <h4 class="font-bold text-sugar-900">搭乘市區公車</h4>
+                            </div>
+                            <p class="text-xs text-gray-600 leading-relaxed">
+                                可搭乘台中市公車至「帝國製糖廠」站或「大智樂業路口」站下車，步行約 3 分鐘抵達園區入口。
+                            </p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl shadow-sm">
+                            <div class="flex items-center gap-3 mb-3">
+                                <i class="fa-solid fa-car text-amberBrick text-xl"></i>
+                                <h4 class="font-bold text-sugar-900">自行開車/停車資訊</h4>
+                            </div>
+                            <p class="text-xs text-gray-600 leading-relaxed">
+                                導覽設定「帝國製糖廠臺中營業所」。園區周邊設有樂業路公有停車場及 LaLaport 停車場可供停車。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guided Tour Booking Form & FAQ Accordion Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Booking Form -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-sugar-200">
+                        <h3 class="text-2xl font-serif font-bold text-sugar-900 mb-2">團體導覽線上預約</h3>
+                        <p class="text-xs text-gray-500 mb-6">如需 10 人以上團體導覽服務，請於預定參觀日 7 天前填表預約。</p>
+
+                        <form id="tour-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold text-sugar-900 mb-1">申請人/單位名稱 *</label>
+                                <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-sugar-600 focus:outline-none" placeholder="例如：張先生 / 某某國小">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-sugar-900 mb-1">聯絡電話 *</label>
+                                    <input type="tel" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-sugar-600 focus:outline-none" placeholder="0912-345678">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-sugar-900 mb-1">預約人數 *</label>
+                                    <input type="number" min="10" max="50" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-sugar-600 focus:outline-none" placeholder="10-50人">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-sugar-900 mb-1">預計參觀日期 *</label>
+                                <input type="date" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-sugar-600 focus:outline-none">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-sugar-900 mb-1">備註說明</label>
+                                <textarea rows="3" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm focus:ring-2 focus:ring-sugar-600 focus:outline-none" placeholder="如有特殊需求請在此註明"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-sugar-700 hover:bg-sugar-800 text-white font-bold py-3 rounded-lg shadow transition-colors text-sm">
+                                送出預約申請
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Accordion FAQ -->
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-sugar-900 mb-6">常見問題 FAQ</h3>
+                        
+                        <div class="space-y-4">
+                            <!-- FAQ Item 1 -->
+                            <div class="border border-sugar-200 rounded-xl bg-white overflow-hidden">
+                                <button onclick="toggleFaq(1)" class="w-full p-4 text-left font-bold text-sugar-900 flex justify-between items-center bg-sugar-50/50 hover:bg-sugar-100/50 transition-colors">
+                                    <span>園區是否允許攜帶寵物入內？</span>
+                                    <i id="faq-icon-1" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                                </button>
+                                <div id="faq-content-1" class="hidden p-4 text-xs text-gray-600 border-t border-sugar-100 leading-relaxed bg-white">
+                                    戶外湧泉公園歡迎攜帶寵物（需繫牽繩或放置於寵物車中）；歷史建築室內展館區域，除導盲犬外，寵物需放置於不露頭之寵物箱/車內方可入館。
+                                </div>
+                            </div>
+
+                            <!-- FAQ Item 2 -->
+                            <div class="border border-sugar-200 rounded-xl bg-white overflow-hidden">
+                                <button onclick="toggleFaq(2)" class="w-full p-4 text-left font-bold text-sugar-900 flex justify-between items-center bg-sugar-50/50 hover:bg-sugar-100/50 transition-colors">
+                                    <span>園區內是否有提供餐飲服務？</span>
+                                    <i id="faq-icon-2" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                                </button>
+                                <div id="faq-content-2" class="hidden p-4 text-xs text-gray-600 border-t border-sugar-100 leading-relaxed bg-white">
+                                    園區歷史建築內設有主題餐廳與文化茶館，提供特色精緻餐點、下午茶與手作甜點，讓訪客可以在古蹟氛圍中享受美食。
+                                </div>
+                            </div>
+
+                            <!-- FAQ Item 3 -->
+                            <div class="border border-sugar-200 rounded-xl bg-white overflow-hidden">
+                                <button onclick="toggleFaq(3)" class="w-full p-4 text-left font-bold text-sugar-900 flex justify-between items-center bg-sugar-50/50 hover:bg-sugar-100/50 transition-colors">
+                                    <span>園區無障礙設施完善嗎？</span>
+                                    <i id="faq-icon-3" class="fa-solid fa-chevron-down text-gray-400 transition-transform"></i>
+                                </button>
+                                <div id="faq-content-3" class="hidden p-4 text-xs text-gray-600 border-t border-sugar-100 leading-relaxed bg-white">
+                                    是的，展館入口設有無障礙坡道，館內設有無障礙洗手間與電梯。戶外公園環湖木棧道平整，方便輪椅與嬰兒車通行。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Notification Modal (No alert allowed) -->
+    <div id="toast-modal" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 ease-out pointer-events-none">
+        <div class="bg-sugar-900 text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3 border border-sugar-700">
+            <i class="fa-solid fa-circle-check text-green-400 text-xl"></i>
+            <div>
+                <h4 id="toast-title" class="font-bold text-sm">預約成功</h4>
+                <p id="toast-message" class="text-xs text-sugar-200">我們將盡快與您聯繫確認細節！</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-sugar-900 text-white border-t border-sugar-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Footer Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 rounded-full bg-amberBrick flex items-center justify-center font-serif font-bold text-base">糖</div>
+                        <span class="font-serif font-bold text-xl">台中帝國製糖廠專題</span>
+                    </div>
+                    <p class="text-xs text-sugar-300 max-w-sm leading-relaxed mb-4">
+                        本網頁為台中帝國製糖廠歷史文化與生態園區專題數位導覽成果。致力於推廣台中在地文化資產與工業歷史記憶。
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-serif font-bold text-sm text-sugar-200 mb-3 border-l-2 border-amberBrick pl-2">快速連結</h4>
+                    <ul class="space-y-2 text-xs text-sugar-300">
+                        <li><a href="#home" onclick="navigateTo('home')" class="hover:text-white transition-colors">首頁總覽</a></li>
+                        <li><a href="#history" onclick="navigateTo('history')" class="hover:text-white transition-colors">歷史沿革與建築</a></li>
+                        <li><a href="#park" onclick="navigateTo('park')" class="hover:text-white transition-colors">園區景觀導覽</a></li>
+                        <li><a href="#exhibitions" onclick="navigateTo('exhibitions')" class="hover:text-white transition-colors">展覽活動</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-serif font-bold text-sm text-sugar-200 mb-3 border-l-2 border-amberBrick pl-2">聯絡專題團隊</h4>
+                    <ul class="space-y-2 text-xs text-sugar-300">
+                        <li><i class="fa-solid fa-envelope mr-2"></i> info@sugarfactory-project.tw</li>
+                        <li><i class="fa-solid fa-phone mr-2"></i> (04) 2221-1234</li>
+                        <li><i class="fa-solid fa-location-dot mr-2"></i> 台中市東區樂業路30號</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-sugar-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-sugar-400">
+                <p>&copy; 2026 台中帝國糖廠專題研究團隊. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-facebook text-lg"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-instagram text-lg"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-youtube text-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Interactive Spot Details Data for Section 3
+        const spotsData = [
+            {
+                title: "帝國製糖廠臺中營業所",
+                tag: "歷史古蹟區",
+                image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80",
+                description: "這座歷史建築為日本帝國製糖株式會社於1935年創立的營業辦公大樓。室內保留了挑高桁架結構，目前常態舉辦台中產業文化展覽、職人手作體驗及文化餐飲服務。"
+            },
+            {
+                title: "帝國糖廠湧泉公園湖畔",
+                tag: "生態水岸區",
+                image: "https://images.unsplash.com/photo-1509660933844-6910e1276570?auto=format&fit=crop&w=1000&q=80",
+                description: "原本開挖基坑意外形成自然湧泉池，現已改建為占地廣闊的湧泉生態公園。湖畔綠樹成蔭，棲息眾多鳥類與水生植物，為台中東區極佳的綠洲生態景觀。"
+            },
+            {
+                title: "舊糖鐵軌道意象步道",
+                tag: "鐵道人文區",
+                image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
+                description: "園區保存並復刻昔日運輸甘蔗與糖產品的五分車鐵道遺跡，營造出時光倒流的歷史走廊感，是訪客拍照打卡的熱門場景。"
+            },
+            {
+                title: "星泉湖環湖木棧道",
+                tag: "景觀地標",
+                image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+                description: "沿著星泉湖興建的環湖親水步道與觀景平台，讓民眾能近距離欣賞水波光影與周邊現代城市天際線的和諧對比。"
+            }
+        ];
+
+        // SPA Navigation Logic
+        function navigateTo(sectionId) {
+            // Hide all pages
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            // Show target section
+            const target = document.getElementById(`section-${sectionId}`);
+            if(target) {
+                target.classList.add('active');
+            }
+
+            // Update Nav Active State
+            const navBtns = document.querySelectorAll('.nav-btn');
+            navBtns.forEach(btn => {
+                btn.classList.remove('text-sugar-700', 'font-bold', 'bg-sugar-100');
+                btn.classList.add('text-gray-600');
+            });
+            const activeNav = document.getElementById(`nav-${sectionId}`);
+            if(activeNav) {
+                activeNav.classList.add('text-sugar-700', 'font-bold', 'bg-sugar-100');
+                activeNav.classList.remove('text-gray-600');
+            }
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Mobile Drawer Toggle Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeDrawerBtn = document.getElementById('close-drawer-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const mobileDrawerOverlay = document.getElementById('mobile-drawer-overlay');
+
+        function openDrawer() {
+            mobileDrawer.classList.remove('-translate-x-full');
+            mobileDrawerOverlay.classList.remove('hidden');
+        }
+
+        function closeDrawer() {
+            mobileDrawer.classList.add('-translate-x-full');
+            mobileDrawerOverlay.classList.add('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', openDrawer);
+        closeDrawerBtn.addEventListener('click', closeDrawer);
+        mobileDrawerOverlay.addEventListener('click', closeDrawer);
+
+        // Section 3: Spot Selector function
+        function selectSpot(index) {
+            const data = spotsData[index];
+            if (!data) return;
+
+            // Update contents
+            document.getElementById('spot-title').innerText = data.title;
+            document.getElementById('spot-tag').innerText = data.tag;
+            document.getElementById('spot-description').innerText = data.description;
+            document.getElementById('spot-image').src = data.image;
+
+            // Update active button state
+            const buttons = document.querySelectorAll('.spot-btn');
+            buttons.forEach((btn, idx) => {
+                if (idx === index) {
+                    btn.classList.add('border-l-4', 'border-l-amberBrick', 'bg-sugar-50');
+                } else {
+                    btn.classList.remove('border-l-4', 'border-l-amberBrick', 'bg-sugar-50');
+                }
+            });
+        }
+
+        // Section 4: Filter Exhibitions
+        function filterExhibitions(category) {
+            const cards = document.querySelectorAll('.ex-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Update filter button styling
+            const filterBtns = document.querySelectorAll('.ex-filter-btn');
+            filterBtns.forEach(btn => {
+                btn.classList.remove('bg-sugar-700', 'text-white');
+                btn.classList.add('bg-white', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-white', 'text-gray-700');
+            event.target.classList.add('bg-sugar-700', 'text-white');
+        }
+
+        // FAQ Toggle Accordion
+        function toggleFaq(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Toast Notification System
+        function showToast(title, message) {
+            const toast = document.getElementById('toast-modal');
+            document.getElementById('toast-title').innerText = title;
+            document.getElementById('toast-message').innerText = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4000);
+        }
+
+        // Handle Booking Form Submit
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            showToast('導覽預約已送出！', '服務團隊將於 24 小時內以電話或 Email 與您聯繫。');
+            document.getElementById('tour-form').reset();
+        }
+
+        // Header shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
